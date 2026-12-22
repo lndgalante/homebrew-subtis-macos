@@ -7,22 +7,22 @@ class Subtis < Formula
   on_macos do
     on_arm do
       url "https://github.com/lndgalante/homebrew-subtis-macos/releases/download/v2.0.0/subtis-2.0.0-darwin-arm64.tar.gz"
-      sha256 "7cf1e15a3d9ced6baa515dc21a6d146b54c3301881884ddd0fb618b9f53269ce"
+      sha256 "a2731e19dcc1165642f391a3f340936d44a9f521483ac53fa72b92343d534f9f"
     end
     on_intel do
       url "https://github.com/lndgalante/homebrew-subtis-macos/releases/download/v2.0.0/subtis-2.0.0-darwin-x64.tar.gz"
-      sha256 "0dddb66f87382f07b6fbe64a000ca7d4bf7a50a1642ce00eb6014f498a604aa9"
+      sha256 "02a52963ff384f187fa32da9254d1098306ab22aec94ecd8c4849c56812ab652"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/lndgalante/homebrew-subtis-macos/releases/download/v2.0.0/subtis-2.0.0-linux-arm64.tar.gz"
-      sha256 "8e531261265c53f4dbd8a3d81c2c5f8f07eefb4891a1894d115021e28be26f78"
+      sha256 "3c6db5822672c4429d0c5b8106c32fc0c31a197d58bc5dc76259ffdfd2e0ff41"
     end
     on_intel do
       url "https://github.com/lndgalante/homebrew-subtis-macos/releases/download/v2.0.0/subtis-2.0.0-linux-x64.tar.gz"
-      sha256 "8809a8028be9255ef3314688c7923d145b94b48bce10c64fb06a385c83b9b46d"
+      sha256 "d2c299bc3df66013a16ba1daaebba39f6aceacde55bbe52c01a6407f046225f6"
     end
   end
 
